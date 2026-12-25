@@ -1,0 +1,4 @@
+/* the silk inside each of the four boxes drifts slowly once the red line reaches it */
+.steps li{background-position:32% 50%!important;transition:background-position 3s cubic-bezier(.3,0,.2,1)}.steps li.on{background-position:56% 50%!important}
+@media(max-width:860px){.steps li{background-size:160% auto!important}}
+@media(prefers-reduced-motion:reduce){.steps li{transition:none}}

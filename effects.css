@@ -1,0 +1,8 @@
+/* red buttons: brand red on top, darker towards the bottom; also works on the navy hover colour */
+.btn{background-image:linear-gradient(#0000 10%,#50000040)}
+
+/* shadows: light from above, always navy */
+.btn{box-shadow:inset 0 1px 0 #ffffff4d,0 2px 4px #0a1c3d40,0 14px 22px -8px #0a1c3d8c;transition:background-color .18s,color .18s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 #ffffff33,0 3px 6px #0a1c3d40,0 20px 28px -8px #0a1c3d99}
+.btn:active{transform:translateY(1px);box-shadow:inset 0 1px 0 #ffffff33,0 1px 2px #0a1c3d66,0 4px 8px -3px #0a1c3d80}
+.pick,.photo{box-shadow:0 4px 10px #0a1c3d24,0 32px 44px -22px #0a1c3d80}
